@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated payloads (output/ is the intended drop location)
+output/
+
+# PyInstaller artifacts
+*.spec
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Blog post
+*.md
+!README.md
